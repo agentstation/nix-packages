@@ -1,0 +1,17 @@
+# Nix build outputs
+result
+result-*
+
+# Nix development
+.direnv/
+.envrc
+
+# macOS
+.DS_Store
+
+# Editor directories
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
